@@ -1,0 +1,62 @@
+# ==============================
+# IDE et éditeurs
+# ==============================
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+*.swo
+
+# ==============================
+# Fichiers temporaires
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.log
+*.cache
+*.old
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+ENV/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+
+# ==============================
+# Fichiers sensibles
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+service-account.json
+
+# ==============================
+# Bases de données locales
+# ==============================
+*.sqlite
+*.sqlite3
